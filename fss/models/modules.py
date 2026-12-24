@@ -2,7 +2,7 @@
 
 DFN code (CAB, RRB, DFN) adapted from https://github.com/lxtGH/dfn_seg.git
 ImageEncoder adapted from torchvision resnet.
-FSSLearner / FSSModel adapted from DGPNet (https://github.com/joakimjohnander/dgpnet).
+FSSLearner / FSSModel adapted from DGPNet (https://github.com/joakimjohnander/DGPNet).
 """
 import math
 
